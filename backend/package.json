@@ -17,7 +17,7 @@
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^9.13.6",
-    "resend": "^4.0.1"
+    "resend": "^6.51.2"
   },
   "description": "",
   "engines": {
